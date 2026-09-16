@@ -5,7 +5,7 @@
       "conditions": {
         "items": [
           {
-            "items": "#forge:ingots/iron"
+            "items": "#c:ingots/iron"
           }
         ]
       },
@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "bibliocraft:color/yellow/fancy_iron_lamp"
+        "recipes": "bibliocraft:color/yellow/fancy_iron_lamp"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

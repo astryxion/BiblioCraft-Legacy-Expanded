@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "bibliocraft:wood/crimson/tool_rack"
+        "recipes": "bibliocraft:wood/crimson/tool_rack"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

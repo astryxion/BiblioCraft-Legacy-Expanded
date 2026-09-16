@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "bibliocraft:wood/warped/fancy_sign"
+        "recipes": "bibliocraft:wood/warped/fancy_sign"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

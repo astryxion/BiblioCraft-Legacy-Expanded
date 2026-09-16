@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "bibliocraft:tall_seat_backs",
+  "key": {
+    "#": "bibliocraft:orange_poplar_flat_seat_back",
+    "S": "minecraft:poplar_slab"
+  },
+  "pattern": [
+    "S",
+    "#"
+  ],
+  "result": {
+    "id": "bibliocraft:orange_poplar_tall_seat_back"
+  }
+}

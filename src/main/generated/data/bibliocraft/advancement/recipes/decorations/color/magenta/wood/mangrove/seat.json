@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "bibliocraft:color/magenta/wood/mangrove/seat"
+        "recipes": "bibliocraft:color/magenta/wood/mangrove/seat"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

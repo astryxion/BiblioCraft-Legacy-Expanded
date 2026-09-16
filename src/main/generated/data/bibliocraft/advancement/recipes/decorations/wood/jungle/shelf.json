@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "bibliocraft:wood/jungle/shelf"
+        "recipes": "bibliocraft:wood/jungle/shelf"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

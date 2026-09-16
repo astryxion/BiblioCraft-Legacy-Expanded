@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "bibliocraft:wood/bamboo/label"
+        "recipes": "bibliocraft:wood/bamboo/label"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

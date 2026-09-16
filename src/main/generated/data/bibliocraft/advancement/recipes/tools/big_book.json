@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "bibliocraft:big_book"
+        "recipes": "bibliocraft:big_book"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

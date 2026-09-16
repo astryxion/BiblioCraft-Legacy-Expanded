@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "bibliocraft:color/pink/wood/acacia/fancy_seat_back"
+        "recipes": "bibliocraft:color/pink/wood/acacia/fancy_seat_back"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

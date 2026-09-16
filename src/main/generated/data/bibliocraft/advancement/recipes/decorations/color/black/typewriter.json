@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "bibliocraft:color/black/typewriter"
+        "recipes": "bibliocraft:color/black/typewriter"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

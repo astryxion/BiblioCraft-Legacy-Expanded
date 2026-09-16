@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "bibliocraft:wood/warped/potion_shelf"
+        "recipes": "bibliocraft:wood/warped/potion_shelf"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

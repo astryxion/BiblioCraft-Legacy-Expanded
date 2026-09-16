@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "bibliocraft:color/green/wood/warped/display_case"
+        "recipes": "bibliocraft:color/green/wood/warped/display_case"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

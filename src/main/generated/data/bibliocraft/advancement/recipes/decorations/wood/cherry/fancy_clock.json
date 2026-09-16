@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "bibliocraft:wood/cherry/fancy_clock"
+        "recipes": "bibliocraft:wood/cherry/fancy_clock"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

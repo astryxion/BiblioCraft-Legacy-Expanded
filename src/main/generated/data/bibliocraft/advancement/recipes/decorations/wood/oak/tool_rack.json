@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "bibliocraft:wood/oak/tool_rack"
+        "recipes": "bibliocraft:wood/oak/tool_rack"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "bibliocraft:wood/dark_oak/fancy_sign"
+        "recipes": "bibliocraft:wood/dark_oak/fancy_sign"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

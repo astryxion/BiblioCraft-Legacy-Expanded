@@ -5,7 +5,7 @@
       "conditions": {
         "items": [
           {
-            "items": "#forge:ingots/iron"
+            "items": "#c:ingots/iron"
           }
         ]
       },
@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "bibliocraft:tape_measure"
+        "recipes": "bibliocraft:tape_measure"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

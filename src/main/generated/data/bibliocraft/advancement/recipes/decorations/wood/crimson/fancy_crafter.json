@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "bibliocraft:wood/crimson/fancy_crafter"
+        "recipes": "bibliocraft:wood/crimson/fancy_crafter"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "bibliocraft:wood/oak/bookcase"
+        "recipes": "bibliocraft:wood/oak/bookcase"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

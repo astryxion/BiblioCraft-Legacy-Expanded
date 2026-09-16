@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "bibliocraft:wood/mangrove/fancy_clock"
+        "recipes": "bibliocraft:wood/mangrove/fancy_clock"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

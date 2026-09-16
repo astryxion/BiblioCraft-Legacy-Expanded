@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "bibliocraft:color/orange/sword_pedestal"
+        "recipes": "bibliocraft:color/orange/sword_pedestal"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "bibliocraft:wood/acacia/fancy_armor_stand"
+        "recipes": "bibliocraft:wood/acacia/fancy_armor_stand"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

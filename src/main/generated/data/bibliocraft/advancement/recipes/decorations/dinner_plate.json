@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "bibliocraft:dinner_plate"
+        "recipes": "bibliocraft:dinner_plate"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

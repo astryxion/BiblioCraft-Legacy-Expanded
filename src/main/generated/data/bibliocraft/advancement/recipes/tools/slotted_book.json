@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "bibliocraft:slotted_book"
+        "recipes": "bibliocraft:slotted_book"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

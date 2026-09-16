@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "bibliocraft:wood/cherry/fancy_sign"
+        "recipes": "bibliocraft:wood/cherry/fancy_sign"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

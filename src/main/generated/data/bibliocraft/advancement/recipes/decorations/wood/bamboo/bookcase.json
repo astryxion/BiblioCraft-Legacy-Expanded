@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "bibliocraft:wood/bamboo/bookcase"
+        "recipes": "bibliocraft:wood/bamboo/bookcase"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

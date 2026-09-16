@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "bibliocraft:wood/cherry/tool_rack"
+        "recipes": "bibliocraft:wood/cherry/tool_rack"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

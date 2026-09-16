@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "bibliocraft:color/black/wood/bamboo/seat"
+        "recipes": "bibliocraft:color/black/wood/bamboo/seat"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

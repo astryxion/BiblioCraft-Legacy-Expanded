@@ -5,7 +5,7 @@
       "conditions": {
         "items": [
           {
-            "items": "#forge:ingots/copper"
+            "items": "#c:ingots/copper"
           }
         ]
       },
@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "bibliocraft:iron_printing_table"
+        "recipes": "bibliocraft:iron_printing_table"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

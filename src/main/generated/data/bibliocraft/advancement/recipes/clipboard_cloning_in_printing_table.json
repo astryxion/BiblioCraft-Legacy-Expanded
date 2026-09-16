@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "bibliocraft:clipboard_cloning_in_printing_table"
+        "recipes": "bibliocraft:clipboard_cloning_in_printing_table"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

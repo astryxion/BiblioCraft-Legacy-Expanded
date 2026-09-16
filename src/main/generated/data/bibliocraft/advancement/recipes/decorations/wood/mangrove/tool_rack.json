@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "bibliocraft:wood/mangrove/tool_rack"
+        "recipes": "bibliocraft:wood/mangrove/tool_rack"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

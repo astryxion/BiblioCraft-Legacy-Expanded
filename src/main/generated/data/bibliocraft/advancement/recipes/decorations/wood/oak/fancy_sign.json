@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "bibliocraft:wood/oak/fancy_sign"
+        "recipes": "bibliocraft:wood/oak/fancy_sign"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "bibliocraft:wood/spruce/fancy_sign"
+        "recipes": "bibliocraft:wood/spruce/fancy_sign"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

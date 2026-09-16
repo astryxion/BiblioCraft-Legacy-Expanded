@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "bibliocraft:wood/birch/table"
+        "recipes": "bibliocraft:wood/birch/table"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

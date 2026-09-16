@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "bibliocraft:grandfather_clock",
+  "ingredients": [
+    "bibliocraft:poplar_fancy_clock",
+    "bibliocraft:poplar_fancy_clock"
+  ],
+  "result": {
+    "id": "bibliocraft:poplar_grandfather_clock"
+  }
+}

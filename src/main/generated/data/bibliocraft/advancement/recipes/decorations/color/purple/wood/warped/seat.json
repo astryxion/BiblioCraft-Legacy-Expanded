@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "bibliocraft:color/purple/wood/warped/seat"
+        "recipes": "bibliocraft:color/purple/wood/warped/seat"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

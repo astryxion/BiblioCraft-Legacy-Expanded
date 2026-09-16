@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "bibliocraft:wood/warped/bookcase"
+        "recipes": "bibliocraft:wood/warped/bookcase"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

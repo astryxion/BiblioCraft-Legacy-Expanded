@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "bibliocraft:wood/crimson/table"
+        "recipes": "bibliocraft:wood/crimson/table"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "bibliocraft:disc_rack"
+        "recipes": "bibliocraft:disc_rack"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

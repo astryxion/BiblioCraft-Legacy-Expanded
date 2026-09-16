@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "bibliocraft:wood/jungle/fancy_armor_stand"
+        "recipes": "bibliocraft:wood/jungle/fancy_armor_stand"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

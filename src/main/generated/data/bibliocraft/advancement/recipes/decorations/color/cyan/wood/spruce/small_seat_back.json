@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "bibliocraft:color/cyan/wood/spruce/small_seat_back"
+        "recipes": "bibliocraft:color/cyan/wood/spruce/small_seat_back"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

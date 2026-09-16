@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "bibliocraft:wood/warped/grandfather_clock"
+        "recipes": "bibliocraft:wood/warped/grandfather_clock"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

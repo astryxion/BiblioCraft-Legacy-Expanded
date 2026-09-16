@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "bibliocraft:color/yellow/wood/birch/tall_seat_back"
+        "recipes": "bibliocraft:color/yellow/wood/birch/tall_seat_back"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "bibliocraft:wood/mangrove/label"
+        "recipes": "bibliocraft:wood/mangrove/label"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

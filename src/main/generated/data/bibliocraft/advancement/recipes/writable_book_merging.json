@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "bibliocraft:writable_book_merging"
+        "recipes": "bibliocraft:writable_book_merging"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

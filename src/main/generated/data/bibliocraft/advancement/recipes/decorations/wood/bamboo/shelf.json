@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "bibliocraft:wood/bamboo/shelf"
+        "recipes": "bibliocraft:wood/bamboo/shelf"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

@@ -5,7 +5,7 @@
       "conditions": {
         "items": [
           {
-            "items": "#forge:dusts/redstone"
+            "items": "#c:dusts/redstone"
           }
         ]
       },
@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "bibliocraft:desk_bell"
+        "recipes": "bibliocraft:desk_bell"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

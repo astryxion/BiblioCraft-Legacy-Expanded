@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "bibliocraft:color/blue/wood/crimson/raised_seat_back"
+        "recipes": "bibliocraft:color/blue/wood/crimson/raised_seat_back"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

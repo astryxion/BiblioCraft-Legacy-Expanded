@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "bibliocraft:wood/dark_oak/potion_shelf"
+        "recipes": "bibliocraft:wood/dark_oak/potion_shelf"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

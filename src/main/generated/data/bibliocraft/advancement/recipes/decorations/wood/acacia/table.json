@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "bibliocraft:wood/acacia/table"
+        "recipes": "bibliocraft:wood/acacia/table"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

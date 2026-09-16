@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "bibliocraft:wood/acacia/shelf"
+        "recipes": "bibliocraft:wood/acacia/shelf"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

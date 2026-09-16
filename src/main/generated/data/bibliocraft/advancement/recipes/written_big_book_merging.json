@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "bibliocraft:written_big_book_merging"
+        "recipes": "bibliocraft:written_big_book_merging"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

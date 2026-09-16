@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "bibliocraft:clipboard"
+        "recipes": "bibliocraft:clipboard"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
